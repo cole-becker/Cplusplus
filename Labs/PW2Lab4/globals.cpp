@@ -1,0 +1,13 @@
+int map_size_x = 0; // The width of the game map (number of columns).
+int map_size_y = 0; // The height of the game map (number of rows).
+int player_count = 0; // The number of players (robots) participating in the game.
+int num_of_commands = 84; // The total number of commands available in the game.
+int start_robot_x_id = 1; // Index for the starting x-coordinate of the robot in the robot conditions array.
+int start_robot_y_id = 0; // Index for the starting y-coordinate of the robot in the robot conditions array.
+int robot_x_id = 3; // Index for the current x-coordinate of the robot in the robot conditions array.
+int robot_y_id = 2; // Index for the current y-coordinate of the robot in the robot conditions array.
+int direction_id = 4; // Index for the direction the robot is facing in the robot conditions array.
+int damage_id = 5; // Index for the amount of damage a robot has taken in the robot conditions array.
+int reboot_id = 6; // Index indicating whether the robot is in reboot mode in the robot conditions array (1 for next turn).
+int recent_flag_id = 7; // Index for the most recent flag number the robot has touched in the robot conditions array.
+bool verbose = false;
